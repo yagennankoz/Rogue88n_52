@@ -1,0 +1,76 @@
+Third-party notices
+===================
+
+このプログラムは、Rogue 5.2（Berkeley, 1982）を NEC PC-8801 へ移植したものです。
+ゲーム本体は RogueForge が公開している rogueforge/rogue5.2 を土台にしています。
+これは、CSRG Archive CD-ROM に収録された 4.1BSD のインストール済みバイナリ
+（4.1.snap/usr/lasttape/usr/games/rogue、
+md5 7160b215bcb7708b830bb189f78313b9）とバイト単位で一致するよう
+再構築された Rogue 5.2 のソースです。本移植ではそのタグ 19820720-bsd4.1
+（コミット 212d0918b4c455821b97c0e011044497c2d6eab5）を用いました。
+
+    Rogue                              Michael Toy, Ken Arnold, Glenn Wichman
+    Rogue 5.2 ソースの再構築・公開       RogueForge (rogueforge/rogue5.2)
+    PC-8801 移植（本プログラム）         YagenNankoz（ナンコツ）
+
+    rogueforge/rogue5.2: https://github.com/rogueforge/rogue5.2
+
+このファイルは、配布バイナリに含まれるサードパーティ製コードの
+著作権表示とライセンス条件をまとめたものです。
+同梱の LICENSE は、PC-8801 移植部分（移植のためのコードなど
+本移植で加えた変更）だけを対象とします。
+原作と、本プログラムが土台とした第三者のコードは、このファイルに
+掲げるそれぞれの著作権表示とライセンス条件に従います。
+
+
+1. Rogue
+--------
+
+本プログラムのゲーム本体部分は、以下のライセンス条件に従います。
+（rogueforge/rogue5.2 のタグ 19820720-bsd4.1 に同梱の LICENSE をそのまま転載）
+
+----------------------------------------------------------------------
+Copyright (c) 1980, 1981, 1982, Michael Toy, Ken Arnold, Glenn Wichman
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+----------------------------------------------------------------------
+
+
+2. z88dk
+--------
+
+ビルドには z88dk を用い、そのランタイムライブラリの一部が
+バイナリに含まれます。z88dk 本体は再配布していません。
+z88dk は Clarified Artistic License の下で配布されています。
+同ライセンス第6条は、z88dk のプログラムへの入力として与えられた、
+またはその出力として生成されたスクリプトやライブラリファイルは、
+自動的に z88dk の著作権の下に入るものではないと定め、さらに、
+それらを結合して作成したバイナリイメージの配布は z88dk 本体の
+配布とはみなされず、第3条・第4条の制限も適用されないとしています。
+このため本プログラムのバイナリの配布は、z88dk のライセンス条件に
+縛られないものと判断しています。
+
+z88dk: https://www.z88dk.org/
