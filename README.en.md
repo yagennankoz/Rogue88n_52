@@ -20,11 +20,13 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
 
 - A disk image for the PC-8801 series (all-RAM configuration).
   Set it in drive 1 of a real machine or an emulator and boot.
-  Booting takes a while (about 20 seconds).
-- You are not asked for a name at startup. The name can be changed
-  on the options screen (`o`); the default is "rogue".
+  Booting takes a while (about 25 seconds).
 - If a previous save exists on the disk, you are asked
   `Restore your last game?` at boot.
+- If you do not restore, you are asked `Who are you?`. Pressing
+  RETURN without typing starts the game with the default name
+  (initially "rogue"). The default name can be changed on the
+  options screen (`o`).
 - Save data, the Top Ten scoreboard and the options are stored
   inside the disk image.
 
@@ -38,12 +40,24 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
   port)
 - The year on the tombstone is read from the machine's calendar
   clock (RTC) and shown with four digits
+- Inventory letters stay fixed per item (as in Rogue 5.4.4). At an
+  item prompt, press `*` to pick directly from the list
 
 ## Differences from Rogue 5.2 / known limitations
 
 - Careful running with Ctrl + direction is unique to this port.
   Plain running with Shift and running with `f` work as in the
   original.
+- The name prompt at startup is an addition of this port (the
+  original used the login name). The name you type applies to that
+  game only.
+- `--More--` accepts only SPACE for a short moment after it appears,
+  then any key (to avoid skipping messages by mashing keys). Notes
+  such as a mistyped answer to a prompt are shown without
+  `--More--`.
+- The inventory is grouped by kind, and each item keeps its letter
+  (in the original 5.2, letters shifted whenever you picked something
+  up). Letters may change across a save and restore.
 - The options screen is a list where you pick an item with a letter
   key. Of the original options, flush, step and file are not
   supported. The options are stored on the disk and loaded at the
@@ -57,6 +71,9 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
   (about nine with long names).
 - `!` (shell escape) does nothing. There is no wizard mode and no
   other UNIX-specific feature such as Ctrl-Z.
+- Going down the stairs takes a few seconds while the next level is
+  generated, and a turn in which you pick up an item may pause for
+  about a second.
 
 See "原作との違い・既知の制限" in [MANUAL.md](MANUAL.md) for details.
 
@@ -80,6 +97,11 @@ Press `?` in game for the full list. Main keys:
 | `s` / `^`             | Search / identify a trap                               |
 | `o`                   | Options screen                                         |
 | `S` / `Q`             | Save and quit / quit                                   |
+
+## Build information
+
+- File: `Rogue88n_52.d88`
+- MD5: `32b9431c9d4d4ce7e4caa94effca9ee0`
 
 ## License
 
