@@ -20,7 +20,8 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
 
 - A disk image for the PC-8801 series (all-RAM configuration).
   Set it in drive 1 of a real machine or an emulator and boot.
-  Booting takes a while (about 25 seconds).
+  Booting takes a while (about 20 seconds); `Rogue 5.2 PC-88 --
+  loading...` is shown while loading.
 - If a previous save exists on the disk, you are asked
   `Restore your last game?` at boot.
 - If you do not restore, you are asked `Who are you?`. Pressing
@@ -38,6 +39,11 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
   implemented in full
 - Careful running with Ctrl + direction (an addition unique to this
   port)
+- The cursor keys also move you (Shift + cursor for a plain run,
+  Ctrl + cursor for a careful run). Running and counted repeats stop
+  when you press a key
+- Graphics VRAM is used as a cache, which removes most of the disk
+  waits when picking up or using items, on traps, teleports, etc.
 - The year on the tombstone is read from the machine's calendar
   clock (RTC) and shown with four digits
 - Inventory letters stay fixed per item (as in Rogue 5.4.4). At an
@@ -71,9 +77,13 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
   (about nine with long names).
 - `!` (shell escape) does nothing. There is no wizard mode and no
   other UNIX-specific feature such as Ctrl-Z.
+- Running and counted repeats stop when you press another key (the
+  key is used only to stop and is not taken as a command). In the
+  original, such keys were just queued as type-ahead.
 - Going down the stairs takes a few seconds while the next level is
-  generated, and a turn in which you pick up an item may pause for
-  about a second.
+  generated (`just a moment while I dig the dungeon...` is shown),
+  and a turn in which you pick up an item may pause for about a
+  quarter of a second.
 
 See "原作との違い・既知の制限" in [MANUAL.md](MANUAL.md) for details.
 
@@ -83,7 +93,7 @@ Press `?` in game for the full list. Main keys:
 
 | Key                   | Action                                                 |
 | --------------------- | ------------------------------------------------------ |
-| `h j k l` / `y u b n` | Move (numeric keypad also works)                       |
+| `h j k l` / `y u b n` | Move (numeric keypad and cursor keys also work)        |
 | Shift / Ctrl + move   | Run (Ctrl = careful run)                               |
 | `f` + direction       | Run until something is found                           |
 | `.` / keypad `5`      | Rest                                                   |
@@ -96,12 +106,14 @@ Press `?` in game for the full list. Main keys:
 | `P` / `R`             | Put on / remove a ring                                 |
 | `s` / `^`             | Search / identify a trap                               |
 | `o`                   | Options screen                                         |
+| `Ctrl-R` / `Ctrl-P`   | Repeat the last message                                |
 | `S` / `Q`             | Save and quit / quit                                   |
 
 ## Build information
 
 - File: `Rogue88n_52.d88`
-- MD5: `32b9431c9d4d4ce7e4caa94effca9ee0`
+- Version: v1.0.1
+- MD5: `e8af556667976cd7a23549dcc089dca6`
 
 ## License
 
