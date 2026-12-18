@@ -124,7 +124,7 @@ Press `?` in game for the full list. Main keys:
 
 - File: `Rogue88n_52.d88`
 - Version: v1.0.2
-- MD5: `14e9717e0c78ddf2c5a885bca99e4f81`
+- MD5: `aa481fbd0fc889bc77d65b31be054352`
 
 ## License
 

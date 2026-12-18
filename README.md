@@ -116,7 +116,7 @@ NEC PC-8801 向けの Rogue 5.2（Berkeley, 1982）移植版です。ディス�
 
 - ファイル： `Rogue88n_52.d88`
 - バージョン： v1.0.2
-- MD5： `14e9717e0c78ddf2c5a885bca99e4f81`
+- MD5： `aa481fbd0fc889bc77d65b31be054352`
 
 ## ライセンス
 
