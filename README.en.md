@@ -13,8 +13,8 @@ byte-exactly reproduces the 4.1BSD binary on the CSRG Archive CD.
 This repository is for binary distribution. The disk image is the
 single file `Rogue88n_52.d88`; no source code is included.
 
-For detailed instructions, see [MANUAL.md](MANUAL.md)
-(a detailed manual, in Japanese only).
+For detailed instructions, see [MANUAL.en.md](MANUAL.en.md)
+(a detailed manual; Japanese version: [MANUAL.md](MANUAL.md)).
 
 ## Requirements and how to start
 
@@ -68,8 +68,18 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
   key. Of the original options, flush, step and file are not
   supported. The options are stored on the disk and loaded at the
   next boot.
-- Saving uses a single slot with no file name. After the game ends
-  or is saved, the machine reboots into a new game.
+- Saving uses a single slot with no file name. After the game ends,
+  the machine reboots into a new game. After saving, it does not
+  reboot: it shows
+  `Saved. Reset or switch off - the game resumes on the next boot.`
+  and stops. Reset or switch off; the saved game resumes on the next
+  boot.
+- Nine monsters are renamed from the original (the letters and
+  abilities are unchanged): E evil eye, F flytrap, I incorpreaper,
+  M mockling, P primewyrm, Q quillimp, R rust-beetle, U ur-vile,
+  X xenophage.
+- The options askme and passgo default to yes (both are no in the
+  original).
 - The dungeon differs on every boot. For this, each boot writes a
   small boot counter to the game disk; on a write-protected disk the
   same dungeon may be repeated.
@@ -85,7 +95,8 @@ For detailed instructions, see [MANUAL.md](MANUAL.md)
   and a turn in which you pick up an item may pause for about a
   quarter of a second.
 
-See "原作との違い・既知の制限" in [MANUAL.md](MANUAL.md) for details.
+See "Differences from the original / known limitations" in
+[MANUAL.en.md](MANUAL.en.md) for details.
 
 ## Controls
 
@@ -112,8 +123,8 @@ Press `?` in game for the full list. Main keys:
 ## Build information
 
 - File: `Rogue88n_52.d88`
-- Version: v1.0.1
-- MD5: `e8af556667976cd7a23549dcc089dca6`
+- Version: v1.0.2
+- MD5: `14e9717e0c78ddf2c5a885bca99e4f81`
 
 ## License
 
